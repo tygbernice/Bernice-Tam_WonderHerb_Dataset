@@ -1,0 +1,60 @@
+Age,Cancer_type,Stage,PSP_dosage,T3_dosage
+52,Breast,4,24,6
+80,Saliva line,2,12,0
+70,Lung,2,24,0
+70,Liver,4,24,3
+80,Colon,2,18,0
+53,Breast,2,18,0
+40,Brain,3,24,5
+65,Ovarian,2,12,2
+40,Thyroid,2,12,2
+60,Breast,2,24,4
+65,Benign breast tumor,2,8,0
+63,Colon,2,12,3
+53,Testis,1,18,0
+73,Colon,3,15,3
+41,Lung,4,24,0
+65,Lung,4,21,0
+72,Stomach,2,21,3
+85,Colon,4,21,3
+85,Colon,4,21,3
+73,Prostate,2,12,2
+81,Lung,2,24,3
+92,Throat,2,18,0
+68,Colon,3,21,3
+63,Pancrea,4,9,3
+66,Lumph,2,21,3
+40,Kidney,2,24,4
+65,Pancrea,4,15,3
+84,High grade intestinal polyps,2,8,1
+55,Cervical cell lesions,2,8,2
+67,Breast,2,15,2
+69,Breast,2,0,0
+52,Breast,2,21,2
+54,Lung,2,21,2
+68,Prostate,2,21,3
+75,Cervical,3,24,3
+75,Lung,4,18,0
+42,Cervical cell lesions,2,8,0
+64,"Health 
+Maintenance",2,6,1
+45,"Health 
+Maintenance",2,6,2
+70,"Health 
+Maintenance",2,0,0
+75,Cervical,3,0,0
+40,Ovaries & uterus,3,15,2
+65,Colon,2,21,4
+68,Lung,3,24,6
+73,Breast,2,12,0
+70,Ureter,2,24,3
+69,Vocal cord,1,9,1
+60,Pancrea,4,24,0
+73,Stomach,2,0,0
+55,peritoneal carcinoma,1,24,4
+67, Lymph nodes,3,15,0
+70,Breast,3,10,0
+70,Rheumaatoid,2,15,0
+68,Prostate,2,0,0
+70,Lymph,2,0,0
+72,Breast,3,0,0
